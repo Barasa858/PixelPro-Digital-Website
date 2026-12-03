@@ -1,0 +1,13 @@
+{
+  "background_color": "#111111",
+  "dir": "ltr",
+  "display": "standalone",
+  "name": "PixelPro Digital",
+  "orientation": "any",
+  "scope": "/",
+  "short_name": "PixelPro",
+  "start_url": "/",
+  "theme_color": "#d4af37",
+  "id": "\tpixelpro-digital",
+  "description": "Professional poster design, creative captions and social media marketing to help businesses grow."
+}
